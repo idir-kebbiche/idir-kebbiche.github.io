@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Idir Kebbiche – IT Support Technician</title>
+<meta name="claude:search" content="Bilingual (English/French) personal resume website for Idir Kebbiche, an IT support technician and help desk candidate in Ottawa. Shows a profile summary, core skills, work experience, education, certifications in progress and languages, with a language toggle. Similar to an online CV or portfolio.">
 <style>
 :root{--bg:#f7f8fa;--card:#fff;--text:#1c2430;--muted:#5b6675;--accent:#1f6feb;--line:#e3e7ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151c;--card:#171e28;--text:#e8edf4;--muted:#9aa6b6;--accent:#5b9bff;--line:#263040;color-scheme:dark}}
@@ -15,8 +16,9 @@ header{padding:56px 0 32px}
 .top{display:flex;justify-content:flex-end}
 button.lang{background:none;border:1px solid var(--line);color:var(--text);border-radius:999px;padding:6px 14px;cursor:pointer;font:inherit;font-size:14px}
 h1{font-size:clamp(2rem,6vw,3rem);margin:12px 0 4px;letter-spacing:-.02em}
-.role{color:var(--accent);font-weight:600;font-size:1.2rem;margin:0 0 16px}
-.lead{color:var(--muted);max-width:640px;margin:0 0 20px}
+.role{color:var(--accent);font-weight:600;font-size:1.2rem;margin:0 0 4px}
+.tag{color:var(--muted);font-size:.9rem;margin:0 0 16px;letter-spacing:.03em}
+.lead{color:var(--muted);max-width:680px;margin:0 0 20px}
 .links{display:flex;flex-wrap:wrap;gap:10px}
 .links a{background:var(--accent);color:#fff;text-decoration:none;padding:9px 16px;border-radius:8px;font-weight:600;font-size:15px}
 .links a.alt{background:none;color:var(--accent);border:1px solid var(--accent)}
@@ -33,6 +35,8 @@ ul{margin:0;padding-left:20px;color:var(--muted)}
 li{margin:4px 0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:.9rem}
+.sub{font-size:.95rem;font-weight:600;margin:18px 0 8px;color:var(--text)}
+.sub:first-of-type{margin-top:0}
 footer{padding:28px 0 48px;color:var(--muted);font-size:.9rem}
 </style>
 </head>
@@ -42,10 +46,11 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:.9rem}
   <div class="top"><button class="lang" id="lang" type="button">Français</button></div>
   <h1>Idir Kebbiche</h1>
   <p class="role" data-en="IT Support Technician" data-fr="Technicien en soutien informatique">IT Support Technician</p>
-  <p class="lead" data-en="College-trained programmer with hands-on experience in hardware and software diagnostics, mobile device repair and customer service. I find the problem, explain it clearly and document the fix." data-fr="Diplômé en programmation informatique avec une expérience pratique en diagnostic matériel et logiciel, réparation d’appareils mobiles et service à la clientèle. J’identifie le problème, je l’explique clairement et je documente la solution.">College-trained programmer with hands-on experience in hardware and software diagnostics, mobile device repair and customer service. I find the problem, explain it clearly and document the fix.</p>
+  <p class="tag">IT Support · Help Desk · Technical Support</p>
+  <p class="lead" data-en="IT support technician with a College Diploma (DEC) in Computer Programming and hands-on experience in diagnostics, hardware and software troubleshooting, mobile device repair and user support. Strong in problem-solving, system configuration, technical documentation and customer service." data-fr="Technicien en soutien informatique diplômé en programmation informatique (DEC), avec une expérience pratique en diagnostic, dépannage matériel et logiciel, réparation d’appareils mobiles et assistance aux utilisateurs. Compétent en résolution de problèmes, configuration de systèmes, documentation technique et service à la clientèle.">IT support technician with a College Diploma (DEC) in Computer Programming and hands-on experience in diagnostics, hardware and software troubleshooting, mobile device repair and user support. Strong in problem-solving, system configuration, technical documentation and customer service.</p>
   <div class="links">
     <a href="mailto:idirkebbiche2000@gmail.com" data-en="Email me" data-fr="Me écrire">Email me</a>
-    <a class="alt" href="tel:5144510097">514-451-0097</a>
+    <a class="alt" href="tel:5144510097">514 451-0097</a>
     <a class="alt" href="https://www.linkedin.com/search/results/all/?keywords=Idir%20Kebbiche" target="_blank" rel="noopener">LinkedIn</a>
   </div>
 </header>
@@ -53,10 +58,10 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:.9rem}
 <section>
   <h2 data-en="What I do" data-fr="Ce que je fais">What I do</h2>
   <div class="grid">
-    <div class="card"><h3 data-en="Troubleshooting" data-fr="Dépannage">Troubleshooting</h3><p data-en="Hardware and software diagnosis and resolution, from first symptom to verified fix." data-fr="Diagnostic et résolution de problèmes matériels et logiciels, du premier symptôme à la réparation vérifiée.">Hardware and software diagnosis and resolution, from first symptom to verified fix.</p></div>
-    <div class="card"><h3 data-en="User support" data-fr="Soutien aux utilisateurs">User support</h3><p data-en="Patient technical guidance, training and plain-language explanations for clients." data-fr="Accompagnement technique, formation et explications claires pour les clients.">Patient technical guidance, training and plain-language explanations for clients.</p></div>
-    <div class="card"><h3 data-en="Documentation" data-fr="Documentation">Documentation</h3><p data-en="Intervention reports, issue tracking and recorded solutions." data-fr="Rapports d’intervention, suivi des problèmes et documentation des solutions.">Intervention reports, issue tracking and recorded solutions.</p></div>
-    <div class="card"><h3 data-en="Quality testing" data-fr="Contrôle de qualité">Quality testing</h3><p data-en="Functional tests and quality checks after every repair." data-fr="Tests de fonctionnement et contrôles de qualité après chaque réparation.">Functional tests and quality checks after every repair.</p></div>
+    <div class="card"><h3 data-en="Troubleshooting" data-fr="Dépannage">Troubleshooting</h3><p data-en="Hardware, software and network diagnosis and resolution, from first symptom to verified fix." data-fr="Diagnostic et résolution de problèmes matériels, logiciels et réseau, du premier symptôme à la réparation vérifiée.">Hardware, software and network diagnosis and resolution, from first symptom to verified fix.</p></div>
+    <div class="card"><h3 data-en="User support" data-fr="Soutien aux utilisateurs">User support</h3><p data-en="First-level help desk support, with active listening and plain-language explanations." data-fr="Assistance technique de premier niveau, avec écoute active et explications claires.">First-level help desk support, with active listening and plain-language explanations.</p></div>
+    <div class="card"><h3 data-en="Incident management" data-fr="Gestion des incidents">Incident management</h3><p data-en="Issue identification, service request follow-up and incident reporting." data-fr="Identification des problèmes, suivi des demandes et rapports d’intervention.">Issue identification, service request follow-up and incident reporting.</p></div>
+    <div class="card"><h3 data-en="Quality assurance" data-fr="Contrôle qualité">Quality assurance</h3><p data-en="Diagnostic tests, functional checks and inspections after every repair." data-fr="Tests de diagnostic, vérifications fonctionnelles et inspections après chaque réparation.">Diagnostic tests, functional checks and inspections after every repair.</p></div>
   </div>
 </section>
 
@@ -64,31 +69,77 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:.9rem}
   <h2 data-en="Experience" data-fr="Expérience">Experience</h2>
   <div class="job">
     <h3 data-en="Mobile Device Repair Technician" data-fr="Technicien en réparation d’appareils mobiles">Mobile Device Repair Technician</h3>
-    <div class="meta" data-en="TELUS – Mobile Klinik · Gatineau, QC · Mar 2023 – Present" data-fr="TELUS – Mobile Klinik · Gatineau (QC) · mars 2023 – aujourd’hui">TELUS – Mobile Klinik · Gatineau, QC · Mar 2023 – Present</div>
+    <div class="meta" data-en="TELUS – Mobile Klinik · Gatineau, QC · Mar 2025 – Present" data-fr="TELUS – Mobile Klinik · Gatineau (QC) · mars 2025 – aujourd’hui">TELUS – Mobile Klinik · Gatineau, QC · Mar 2025 – Present</div>
     <ul>
-      <li data-en="Diagnose and resolve hardware and software issues on smartphones and tablets." data-fr="Diagnostiquer et résoudre les problèmes matériels et logiciels des téléphones intelligents et tablettes.">Diagnose and resolve hardware and software issues on smartphones and tablets.</li>
-      <li data-en="Replace screens, batteries, charging ports and other failed components." data-fr="Remplacer écrans, batteries, ports de recharge et autres composants défectueux.">Replace screens, batteries, charging ports and other failed components.</li>
-      <li data-en="Explain findings and repair options to clients and advise on device use." data-fr="Expliquer les diagnostics et les options de réparation aux clients et les conseiller.">Explain findings and repair options to clients and advise on device use.</li>
-      <li data-en="Document diagnostics, repairs and tests in internal systems and manufacturer portals." data-fr="Documenter diagnostics, réparations et tests dans les systèmes internes et les portails des fabricants.">Document diagnostics, repairs and tests in internal systems and manufacturer portals.</li>
+      <li data-en="Diagnose and troubleshoot hardware and software issues on smartphones and tablets." data-fr="Diagnostiquer et résoudre les problèmes matériels et logiciels des téléphones intelligents et tablettes.">Diagnose and troubleshoot hardware and software issues on smartphones and tablets.</li>
+      <li data-en="Perform hardware repairs: screens, batteries, charging ports and other components." data-fr="Effectuer des réparations matérielles : écrans, batteries, ports de recharge et autres composants.">Perform hardware repairs: screens, batteries, charging ports and other components.</li>
+      <li data-en="Run diagnostic tests, functional checks and quality assurance inspections after repairs." data-fr="Réaliser des tests de diagnostic, des vérifications fonctionnelles et des contrôles qualité après réparation.">Run diagnostic tests, functional checks and quality assurance inspections after repairs.</li>
+      <li data-en="Explain technical issues, present repair options and recommend suitable solutions to customers." data-fr="Conseiller les clients, expliquer les problèmes techniques et proposer des solutions adaptées.">Explain technical issues, present repair options and recommend suitable solutions to customers.</li>
+      <li data-en="Document diagnostics, repair procedures and test results in internal systems and manufacturer service portals." data-fr="Documenter les interventions, diagnostics et réparations dans les systèmes internes et portails des fabricants.">Document diagnostics, repair procedures and test results in internal systems and manufacturer service portals.</li>
     </ul>
   </div>
   <div class="job">
-    <h3 data-en="IT Support Attendant / Cybercafé Assistant" data-fr="Préposé au soutien informatique / Assistant de cybercafé">IT Support Attendant / Cybercafé Assistant</h3>
-    <div class="meta" data-en="Cybercafé Targa · Bejaia, Algeria · Mar 2019 – Jun 2022" data-fr="Cybercafé Targa · Bejaïa, Algérie · mars 2019 – juin 2022">Cybercafé Targa · Bejaia, Algeria · Mar 2019 – Jun 2022</div>
+    <h3 data-en="Grocery Delivery Driver &amp; Customer Service Representative" data-fr="Livreur et préposé au service à la clientèle">Grocery Delivery Driver &amp; Customer Service Representative</h3>
+    <div class="meta" data-en="Voilà by IGA · Montreal, QC · Sep 2024 – Mar 2025" data-fr="Voilà par IGA · Montréal (QC) · sept. 2024 – mars 2025">Voilà by IGA · Montreal, QC · Sep 2024 – Mar 2025</div>
     <ul>
-      <li data-en="Gave basic technical help to users and resolved common computer, software and Internet issues." data-fr="Assistance technique de base et résolution des problèmes courants d’ordinateurs, de logiciels et d’Internet.">Gave basic technical help to users and resolved common computer, software and Internet issues.</li>
-      <li data-en="Installed and configured software and peripherals; maintained workstations." data-fr="Installation et configuration de logiciels et périphériques; entretien des postes.">Installed and configured software and peripherals; maintained workstations.</li>
+      <li data-en="Provided professional customer service and answered customer questions and concerns." data-fr="Offrir un service à la clientèle professionnel et répondre aux demandes et préoccupations des clients.">Provided professional customer service and answered customer questions and concerns.</li>
+      <li data-en="Used company software and mobile apps to access orders, track routes and update delivery statuses." data-fr="Utiliser les logiciels et applications internes pour consulter les commandes, suivre les itinéraires et actualiser les statuts.">Used company software and mobile apps to access orders, track routes and update delivery statuses.</li>
+      <li data-en="Handled unexpected situations, communicated delays and verified order accuracy." data-fr="Gérer les imprévus, communiquer les retards et assurer l’exactitude des commandes.">Handled unexpected situations, communicated delays and verified order accuracy.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3 data-en="Cybercafé IT Support Assistant" data-fr="Préposé au soutien informatique de cybercafé">Cybercafé IT Support Assistant</h3>
+    <div class="meta" data-en="Cybercafé Targa · Béjaïa, Algeria · Mar 2020 – Jun 2022" data-fr="Cybercafé Targa · Béjaïa, Algérie · mars 2020 – juin 2022">Cybercafé Targa · Béjaïa, Algeria · Mar 2020 – Jun 2022</div>
+    <ul>
+      <li data-en="Gave technical assistance to users with computer, software and Internet connectivity issues." data-fr="Fournir une assistance technique aux utilisateurs : ordinateurs, logiciels et connexions Internet.">Gave technical assistance to users with computer, software and Internet connectivity issues.</li>
+      <li data-en="Diagnosed and resolved common hardware, software and network problems." data-fr="Diagnostiquer et résoudre les problèmes matériels, logiciels et de connectivité courants.">Diagnosed and resolved common hardware, software and network problems.</li>
+      <li data-en="Installed and configured software and peripherals; performed basic workstation maintenance." data-fr="Installer et configurer des logiciels et périphériques; effectuer la maintenance de base des postes.">Installed and configured software and peripherals; performed basic workstation maintenance.</li>
+      <li data-en="Helped customers with computer applications, software and digital tools." data-fr="Accompagner les clients dans l’utilisation des applications et outils numériques.">Helped customers with computer applications, software and digital tools.</li>
     </ul>
   </div>
 </section>
 
 <section>
   <h2 data-en="Skills" data-fr="Compétences">Skills</h2>
+  <div class="sub" data-en="IT support" data-fr="Soutien informatique">IT support</div>
   <div class="chips">
-    <span class="chip">Windows</span><span class="chip">Microsoft 365</span><span class="chip">Microsoft Office</span>
-    <span class="chip" data-en="Remote support tools" data-fr="Outils de soutien à distance">Remote support tools</span>
+    <span class="chip" data-en="First-level support" data-fr="Assistance de premier niveau">First-level support</span>
+    <span class="chip">Help Desk</span>
+    <span class="chip" data-en="Hardware &amp; software troubleshooting" data-fr="Dépannage matériel et logiciel">Hardware &amp; software troubleshooting</span>
+    <span class="chip" data-en="Software &amp; peripheral setup" data-fr="Installation de logiciels et périphériques">Software &amp; peripheral setup</span>
+  </div>
+  <div class="sub" data-en="Systems &amp; networking" data-fr="Systèmes et réseaux">Systems &amp; networking</div>
+  <div class="chips">
+    <span class="chip">Windows</span><span class="chip">Microsoft 365</span>
+    <span class="chip" data-en="Internet connectivity" data-fr="Connectivité Internet">Internet connectivity</span>
     <span class="chip" data-en="Networking basics" data-fr="Notions de réseautique">Networking basics</span>
+  </div>
+  <div class="sub" data-en="Incident management" data-fr="Gestion des incidents">Incident management</div>
+  <div class="chips">
+    <span class="chip" data-en="Issue identification" data-fr="Identification des problèmes">Issue identification</span>
+    <span class="chip" data-en="Service request follow-up" data-fr="Suivi des demandes">Service request follow-up</span>
+    <span class="chip" data-en="Technical documentation" data-fr="Documentation technique">Technical documentation</span>
+    <span class="chip" data-en="Incident reporting" data-fr="Rapports d’intervention">Incident reporting</span>
+  </div>
+  <div class="sub" data-en="Programming &amp; databases" data-fr="Programmation et bases de données">Programming &amp; databases</div>
+  <div class="chips">
     <span class="chip">JavaScript</span><span class="chip">HTML / CSS</span><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">SQL</span>
+  </div>
+  <div class="sub" data-en="IT tools" data-fr="Outils">IT tools</div>
+  <div class="chips">
+    <span class="chip">Microsoft Office</span>
+    <span class="chip" data-en="Remote support tools" data-fr="Outils de soutien à distance">Remote support tools</span>
+    <span class="chip" data-en="Manufacturer service portals" data-fr="Portails de fabricants">Manufacturer service portals</span>
+  </div>
+  <div class="sub" data-en="Soft skills" data-fr="Compétences interpersonnelles">Soft skills</div>
+  <div class="chips">
+    <span class="chip" data-en="Communication" data-fr="Communication">Communication</span>
+    <span class="chip" data-en="Active listening" data-fr="Écoute active">Active listening</span>
+    <span class="chip" data-en="Customer service" data-fr="Service à la clientèle">Customer service</span>
+    <span class="chip" data-en="Teamwork" data-fr="Travail d’équipe">Teamwork</span>
+    <span class="chip" data-en="Adaptability" data-fr="Adaptabilité">Adaptability</span>
+    <span class="chip" data-en="Time management" data-fr="Gestion du temps">Time management</span>
+    <span class="chip" data-en="Attention to detail" data-fr="Rigueur">Attention to detail</span>
   </div>
 </section>
 
@@ -97,6 +148,17 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:.9rem}
   <div class="job">
     <h3 data-en="College Diploma (DEC) – Computer Programming" data-fr="Diplôme d’études collégiales (DEC) – Programmation informatique">College Diploma (DEC) – Computer Programming</h3>
     <div class="meta" data-en="Collège La Cité · Ottawa, ON · Aug 2024 · Graduated with distinction (GPA 3.639 / 4.0)" data-fr="Collège La Cité · Ottawa (ON) · août 2024 · Diplômé avec distinction (moyenne 3,639 / 4,0)">Collège La Cité · Ottawa, ON · Aug 2024 · Graduated with distinction (GPA 3.639 / 4.0)</div>
+    <ul>
+      <li data-en="Coursework in programming, software development, databases and computer systems." data-fr="Formation en programmation, développement logiciel, bases de données et systèmes informatiques.">Coursework in programming, software development, databases and computer systems.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2 data-en="Certifications &amp; professional development" data-fr="Certifications et formations en cours">Certifications &amp; professional development</h2>
+  <div class="grid">
+    <div class="card"><h3>CompTIA A+</h3><p data-en="IT support certification preparation – In progress." data-fr="Préparation à la certification en soutien informatique – En cours.">IT support certification preparation – In progress.</p></div>
+    <div class="card"><h3>CS50 – Harvard University</h3><p data-en="Computer science and programming coursework – In progress." data-fr="Formation en informatique et programmation – En cours.">Computer science and programming coursework – In progress.</p></div>
   </div>
 </section>
 
@@ -115,7 +177,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:.9rem}
   var lang='en',btn=document.getElementById('lang');
   function apply(){
     document.documentElement.lang=lang;
-    document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=el.getAttribute('data-'+lang);});
+    document.querySelectorAll('[data-en]').forEach(function(el){el.innerHTML=el.getAttribute('data-'+lang);});
     btn.textContent=lang==='en'?'Français':'English';
   }
   btn.addEventListener('click',function(){lang=lang==='en'?'fr':'en';apply();});
